@@ -1,0 +1,7 @@
+{
+  "name": "GlassBox Desktop",
+  "description": "A glossy, transparent glass container for organizing your digital tools with modular drawers and AI-powered image editing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
